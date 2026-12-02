@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZAG Store | إكسسوارات موبايل وصيانة — الزقازيق</title>
+<meta name="description" content="ZAG Store في الزقازيق: إكسسوارات موبايل (أصلي وفيرست كوبي) وصيانة بضمان. اطلب مباشرة على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFFDF7;
+    --white:#FFFFFF;
+    --gold:#C9A227;
+    --gold-bright:#E4C158;
+    --gold-deep:#8B6914;
+    --ink:#211E17;
+    --ink-soft:#5B564A;
+    --line:#EDE6D3;
+    --shadow: 0 20px 50px -20px rgba(139,105,20,0.25);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:'Tajawal', sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.brand{font-family:'Cairo', sans-serif;}
+  a{text-decoration:none; color:inherit;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 24px;}
+  .hidden-section{display:none;}
+
+  /* ===== Header ===== */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(255,253,247,0.9);
+    backdrop-filter: blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 24px; max-width:1180px; margin:0 auto;}
+  .brand{font-size:22px; font-weight:900; letter-spacing:0; display:flex; align-items:center; gap:8px; direction:ltr;}
+  .brand-icon{height:38px; width:auto; border-radius:8px; display:block;}
+  .brand span{color:var(--gold-deep);}
+  .nav-links{display:flex; gap:32px; font-weight:500; font-size:15px;}
+  .nav-links a{position:relative; padding:4px 0; transition:color .2s;}
+  .nav-links a:hover{color:var(--gold-deep);}
+  .nav-links a::after{content:''; position:absolute; bottom:-2px; inset-inline-start:0; width:0; height:2px; background:var(--gold); transition:width .25s;}
+  .nav-links a:hover::after{width:100%;}
+  .nav-actions{display:flex; align-items:center; gap:14px;}
+  .social-mini{display:flex; gap:10px;}
+  .social-mini a{
+    width:34px; height:34px; border-radius:50%;
+    border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    font-size:14px; color:var(--ink-soft);
+    transition:all .2s;
+  }
+  .social-mini a:hover{background:var(--gold); color:white; border-color:var(--gold);}
+  .cart-btn{
+    position:relative; background:var(--ink); color:white;
+    width:42px; height:42px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    font-size:17px; cursor:pointer; border:none;
+  }
+  .cart-count{
+    position:absolute; top:-4px; right:-4px;
+    background:var(--gold); color:white; font-size:11px; font-weight:700;
+    width:19px; height:19px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .burger{display:none; font-size:22px; background:none; border:none; cursor:pointer;}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;
+    padding:90px 24px 70px;
+    overflow:hidden;
+  }
+  .hero-grid{
+    max-width:1180px; margin:0 auto;
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:50px; align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:13px; font-weight:700; color:var(--gold-deep);
+    background:rgba(201,162,39,0.1); padding:6px 14px; border-radius:30px;
+    margin-bottom:20px;
+  }
+  .hero h1{
+    font-size:46px; line-height:1.3; font-weight:900; margin-bottom:20px;
+  }
+  .hero h1 em{font-style:normal; color:var(--gold-deep); position:relative;}
+  .hero p.lead{font-size:17px; color:var(--ink-soft); line-height:1.9; margin-bottom:34px; max-width:480px;}
+  .btn-row{display:flex; gap:16px; flex-wrap:wrap;}
+  .btn{
+    padding:15px 30px; border-radius:10px; font-weight:700; font-size:15px;
+    cursor:pointer; border:none; transition:all .25s; display:inline-flex; align-items:center; gap:8px;
+  }
+  .btn-gold{background:linear-gradient(135deg,var(--gold-bright),var(--gold-deep)); color:white; box-shadow:var(--shadow);}
+  .btn-gold:hover{transform:translateY(-3px); box-shadow:0 25px 40px -15px rgba(139,105,20,0.4);}
+  .btn-outline{background:transparent; border:1.5px solid var(--ink); color:var(--ink);}
+  .btn-outline:hover{background:var(--ink); color:white;}
+
+  .hero-visual{
+    position:relative; aspect-ratio:1/1; border-radius:28px;
+    background:linear-gradient(160deg,#fff,#FBF6E8);
+    border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:var(--shadow);
+  }
+  .hero-visual .phone-icon{
+    font-size:120px; z-index:2; filter: drop-shadow(0 20px 25px rgba(139,105,20,.25));
+  }
+  .float-badge{
+    position:absolute; background:white; border:1px solid var(--line);
+    border-radius:14px; padding:12px 18px; box-shadow:var(--shadow);
+    font-size:13px; font-weight:700; display:flex; align-items:center; gap:8px;
+  }
+  .float-badge.b1{top:12%; right:-6%;}
+  .float-badge.b2{bottom:14%; left:-8%;}
+
+  /* ===== Section heading ===== */
+  .sec-head{text-align:center; max-width:600px; margin:0 auto 50px;}
+  .sec-eyebrow{color:var(--gold-deep); font-weight:700; font-size:13px; letter-spacing:0; margin-bottom:10px; display:block;}
+  .sec-head h2{font-size:34px; font-weight:800; margin-bottom:14px;}
+  .sec-head p{color:var(--ink-soft); font-size:15.5px; line-height:1.8;}
+
+  section{padding:80px 0;}
+
+  /* ===== About ===== */
+  .about{padding:60px 0 20px;}
+  .about-box{
+    max-width:820px; margin:0 auto; background:white; border:1px solid var(--line);
+    border-radius:20px; padding:36px 40px; box-shadow:var(--shadow);
+    border-inline-start:4px solid var(--gold);
+  }
+  .about-box p{font-size:17px; line-height:2.1; color:var(--ink); font-weight:500;}
+
+  /* ===== Why choose us ===== */
+  .why{background:linear-gradient(180deg,var(--white),var(--cream));}
+  .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .why-card{
+    background:white; border:1px solid var(--line); border-radius:18px;
+    padding:32px 24px; text-align:center; transition:all .3s;
+  }
+  .why-card:hover{transform:translateY(-6px); box-shadow:var(--shadow); border-color:var(--gold);}
+  .why-icon{
+    width:60px; height:60px; border-radius:16px; margin:0 auto 18px;
+    background:linear-gradient(135deg,var(--gold-bright),var(--gold-deep));
+    display:flex; align-items:center; justify-content:center; font-size:26px; color:white;
+  }
+  .why-card h3{font-size:17px; margin-bottom:8px; font-weight:700;}
+  .why-card p{font-size:13.5px; color:var(--ink-soft); line-height:1.7;}
+
+  /* ===== Products ===== */
+  .products-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .pcard{
+    background:white; border:1px solid var(--line); border-radius:18px;
+    overflow:hidden; transition:all .3s; position:relative;
+  }
+  .pcard:hover{box-shadow:var(--shadow); transform:translateY(-5px);}
+  .pcard-img{
+    aspect-ratio:1/1; background:linear-gradient(160deg,#FBF6E8,#F3ECD6);
+    display:flex; align-items:center; justify-content:center; font-size:60px;
+    position:relative;
+  }
+  .badge{
+    position:absolute; top:12px; inset-inline-start:12px;
+    background:#C0392B; color:white; font-size:11.5px; font-weight:800;
+    padding:5px 10px; border-radius:20px;
+  }
+  .badge.info{background:var(--ink);}
+  .pcard-body{padding:18px;}
+  .pcard-body h3{font-size:15px; font-weight:700; margin-bottom:8px;}
+  .price-row{display:flex; align-items:center; gap:8px; margin-bottom:14px;}
+  .price-old{font-size:13px; color:#B0AA98; text-decoration:line-through;}
+  .price-new{font-size:18px; font-weight:800; color:var(--gold-deep);}
+  .pcard-actions{display:flex; gap:8px;}
+  .pcard-actions button{
+    flex:1; padding:10px; border-radius:9px; font-size:12.5px; font-weight:700; cursor:pointer; border:none; transition:all .2s;
+  }
+  .add-cart{background:var(--cream); border:1px solid var(--line) !important; color:var(--ink);}
+  .add-cart:hover{border-color:var(--gold) !important; color:var(--gold-deep);}
+  .order-now{background:var(--ink); color:white;}
+  .order-now:hover{background:var(--gold-deep);}
+
+  /* ===== Maintenance ===== */
+  .maint{background:var(--ink); color:white; border-radius:32px; margin:0 24px; max-width:1180px; margin-inline:auto;}
+  .maint-inner{display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; padding:70px 60px;}
+  .maint h2{font-size:32px; font-weight:800; margin-bottom:18px;}
+  .maint p{color:#C9C4B4; line-height:1.9; margin-bottom:26px; font-size:15px;}
+  .maint-list{display:flex; flex-direction:column; gap:14px; margin-bottom:30px;}
+  .maint-list div{display:flex; align-items:center; gap:12px; font-size:14.5px;}
+  .maint-list span.dot{width:8px; height:8px; border-radius:50%; background:var(--gold-bright); flex-shrink:0;}
+  .maint-form{background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); border-radius:20px; padding:30px;}
+  .maint-form h3{font-size:17px; margin-bottom:18px; font-weight:700;}
+  .maint-form input, .maint-form select{
+    width:100%; padding:13px 14px; margin-bottom:12px; border-radius:10px;
+    border:1px solid rgba(255,255,255,0.15); background:rgba(255,255,255,0.05); color:white; font-family:inherit; font-size:14px;
+  }
+  .maint-form input::placeholder{color:#8B876F;}
+  .maint-form button{width:100%; margin-top:6px;}
+
+  /* ===== Testimonials ===== */
+  .test-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  .test-card{background:white; border:1px solid var(--line); border-radius:18px; padding:28px;}
+  .stars{color:var(--gold); font-size:14px; margin-bottom:14px; letter-spacing:2px;}
+  .test-card p{font-size:14.5px; color:var(--ink-soft); line-height:1.85; margin-bottom:20px;}
+  .test-user{display:flex; align-items:center; gap:12px;}
+  .avatar{width:40px; height:40px; border-radius:50%; background:linear-gradient(135deg,var(--gold-bright),var(--gold-deep)); display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:14px;}
+  .test-user h4{font-size:14px; font-weight:700;}
+  .test-user span{font-size:12px; color:var(--ink-soft);}
+
+  /* ===== FAQ ===== */
+  .faq{max-width:800px; margin:0 auto; padding:0 24px;}
+  .faq-item{border-bottom:1px solid var(--line); padding:22px 0; cursor:pointer;}
+  .faq-q{display:flex; justify-content:space-between; align-items:center; font-weight:700; font-size:15.5px;}
+  .faq-q .icon{color:var(--gold-deep); font-size:20px; transition:transform .3s;}
+  .faq-item.open .icon{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease; font-size:14px; color:var(--ink-soft); line-height:1.8;}
+  .faq-item.open .faq-a{max-height:200px; margin-top:14px;}
+
+  /* ===== Contact ===== */
+  .contact{background:linear-gradient(180deg,var(--white),var(--cream));}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:40px;}
+  .contact-card{background:white; border:1px solid var(--line); border-radius:20px; padding:40px;}
+  .contact-social{display:flex; flex-direction:column; gap:14px; margin-top:24px;}
+  .social-row{
+    display:flex; align-items:center; gap:14px; padding:16px 18px;
+    border:1px solid var(--line); border-radius:14px; transition:all .2s;
+  }
+  .social-row:hover{border-color:var(--gold); background:rgba(201,162,39,.05);}
+  .social-row .ic{width:42px; height:42px; border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:18px; color:white; flex-shrink:0;}
+  .ic.fb{background:#1877F2;} .ic.ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);}
+  .ic.tt{background:#000;} .ic.wa{background:#25D366;} .ic.tg{background:#26A5E4;}
+  .map-box{border-radius:20px; overflow:hidden; border:1px solid var(--line); aspect-ratio:1/1; background:linear-gradient(160deg,#FBF6E8,#F3ECD6); display:flex; align-items:center; justify-content:center; font-size:50px;}
+
+  /* ===== Footer ===== */
+  footer{background:var(--ink); color:#C9C4B4; padding:50px 24px 24px;}
+  .footer-grid{display:grid; grid-template-columns:2fr 1fr 1fr; gap:40px; max-width:1180px; margin:0 auto 40px;}
+  footer h4{color:white; font-size:15px; margin-bottom:16px; font-weight:700;}
+  footer .brand{color:white; margin-bottom:12px;}
+  footer p{font-size:13.5px; line-height:1.8;}
+  footer ul{list-style:none;}
+  footer li{margin-bottom:10px; font-size:13.5px;}
+  footer a:hover{color:var(--gold-bright);}
+  .footer-bottom{text-align:center; padding-top:24px; border-top:1px solid rgba(255,255,255,0.1); font-size:12.5px; color:#8B876F; max-width:1180px; margin:0 auto;}
+
+  /* ===== Reveal animation ===== */
+  .reveal{opacity:0; transform:translateY(24px); transition:all .7s cubic-bezier(.2,.7,.3,1);}
+  .reveal.show{opacity:1; transform:translateY(0);}
+
+  /* ===== WhatsApp float ===== */
+  .wa-float{
+    position:fixed; bottom:26px; right:26px; z-index:200;
+    width:58px; height:58px; border-radius:50%; background:#25D366; color:white;
+    display:flex; align-items:center; justify-content:center; font-size:26px;
+    box-shadow:0 10px 30px rgba(37,211,102,.4); cursor:pointer;
+  }
+
+  /* ===== Cart drawer ===== */
+  .cart-drawer{
+    position:fixed; top:0; left:-380px; width:360px; max-width:92vw; height:100%; background:white;
+    z-index:300; box-shadow:20px 0 50px rgba(0,0,0,.15); transition:left .35s ease;
+    display:flex; flex-direction:column;
+  }
+  .cart-drawer.open{left:0;}
+  .cart-head{padding:22px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center;}
+  .cart-head h3{font-size:18px;}
+  .cart-close{background:none; border:none; font-size:22px; cursor:pointer;}
+  .cart-items{flex:1; overflow-y:auto; padding:18px 22px;}
+  .cart-empty{text-align:center; color:var(--ink-soft); padding:60px 20px; font-size:14px;}
+  .cart-item{display:flex; gap:12px; align-items:center; padding:12px 0; border-bottom:1px solid var(--line);}
+  .cart-item .ci-img{width:50px; height:50px; border-radius:10px; background:var(--cream); display:flex; align-items:center; justify-content:center; font-size:22px; flex-shrink:0;}
+  .cart-item .ci-info{flex:1;}
+  .cart-item .ci-info h5{font-size:13.5px; margin-bottom:4px;}
+  .cart-item .ci-info span{font-size:12.5px; color:var(--gold-deep); font-weight:700;}
+  .cart-item .ci-remove{background:none; border:none; color:#B0AA98; cursor:pointer; font-size:16px;}
+  .cart-foot{padding:22px; border-top:1px solid var(--line);}
+  .cart-total{display:flex; justify-content:space-between; font-weight:800; font-size:16px; margin-bottom:16px;}
+  .overlay{position:fixed; inset:0; background:rgba(0,0,0,.35); z-index:290; opacity:0; pointer-events:none; transition:opacity .3s;}
+  .overlay.show{opacity:1; pointer-events:auto;}
+
+  @media(max-width:900px){
+    .nav-links{display:none;}
+    .burger{display:block;}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-visual{max-width:340px; margin:0 auto;}
+    .why-grid{grid-template-columns:repeat(2,1fr);}
+    .products-grid{grid-template-columns:repeat(2,1fr);}
+    .maint-inner{grid-template-columns:1fr; padding:40px 26px;}
+    .test-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr; gap:24px;}
+    .hero h1{font-size:32px;}
+  }
+
+  .pcard-img img{width:100%; height:100%; object-fit:cover;}
+  .ci-img img{width:100%; height:100%; object-fit:cover; border-radius:10px;}
+  .grid-note{grid-column:1/-1; text-align:center; color:var(--ink-soft); padding:30px 10px; font-size:15px;}
+  .btn{text-decoration:none;}
+  .info-card{background:white; border:1px solid var(--line); border-radius:20px; padding:36px; display:flex; flex-direction:column; gap:24px; justify-content:center;}
+  .info-item{display:flex; gap:14px; align-items:flex-start;}
+  .info-ic{width:44px; height:44px; border-radius:12px; background:linear-gradient(135deg,var(--gold-bright),var(--gold-deep)); display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0;}
+  .info-item h4{font-size:15px; margin-bottom:4px;}
+  .info-item p{color:var(--ink-soft); line-height:1.9; font-size:14.5px;}
+  @media(max-width:600px){
+    .social-mini{display:none;}
+    .nav{padding:12px 16px;}
+    .brand{font-size:19px;}
+    .float-badge.b1{right:-2%;} .float-badge.b2{left:-2%;}
+  }
+  #reviews[hidden]{display:none;}
+  #reviewsGrid{align-items:start;}
+  .rv-img{width:100%; height:auto; border-radius:12px; border:1px solid var(--line); margin-bottom:14px; display:block;}
+  .test-card p.rv-text{white-space:pre-line;}
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="nav">
+    <div class="brand"><img src="images/logo-icon.png" alt="ZAG Store" class="brand-icon" width="38" height="38">ZAG <span>Store</span></div>
+    <nav class="nav-links">
+      <a href="#home">الرئيسية</a>
+      <a href="#products">المنتجات</a>
+      <a href="#maintenance">الصيانة</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="social-mini">
+        <a href="https://www.facebook.com/share/14pcMu46GxS/" target="_blank" rel="noopener noreferrer" title="فيسبوك">f</a>
+        <a href="https://www.instagram.com/z.a.g.s.tore" target="_blank" rel="noopener noreferrer" title="إنستجرام">◎</a>
+        <a href="https://www.tiktok.com/@zagstore1" target="_blank" rel="noopener noreferrer" title="تيك توك">♪</a>
+      </div>
+      <button class="cart-btn" id="cartBtn" type="button" aria-label="فتح السلة">🛒<span class="cart-count" id="cartCount">0</span></button>
+      <button class="burger" type="button" aria-label="القائمة">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <div class="hero-grid">
+    <div class="reveal show">
+      <span class="eyebrow">⚡ إكسسوارات موبايل وصيانة — الزقازيق</span>
+      <h1>كل إكسسوارات موبايلك <em>وصيانته</em><br>في مكان واحد</h1>
+      <p class="lead">سماعات وشواحن وباور بانك وإكسسوارات موبايل — فيها الأصلي والفيرست كوبي — وصيانة احترافية بضمان على الشغل.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="#products">تصفّح المنتجات ←</a>
+        <a class="btn btn-outline" href="#maintenance">احجز صيانة</a>
+      </div>
+    </div>
+    <div class="reveal show" style="position:relative;">
+      <div class="float-badge b1">✅ ضمان على الصيانة</div>
+      <div class="hero-visual">
+        <div class="phone-icon">📱</div>
+      </div>
+      <div class="float-badge b2">⭐ أكتر من 500 عميل</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section class="about">
+  <div class="wrap">
+    <div class="about-box reveal">
+      <p>بدأنا ZAG Store في الزقازيق عشان نحل مشكلة بسيطة: صعوبة إيجاد إكسسوارات موثوقة وصيانة محترمة في مكان واحد. دلوقتي بنقدملك جرابات وسماعات وشواحن — فيها الأصلي والفيرست كوبي — وصيانة احترافية بضمان حقيقي. لأننا بنفهم إن موبايلك مش رفاهية، ده جزء من يومك.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Why Choose Us ===== -->
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eyebrow">مميزاتنا</span>
+      <h2>ليه تختار ZAG Store</h2>
+      <p>إحنا مش بس بنبيع إكسسوارات — بنبني ثقة مع كل طلب.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-icon">💬</div><h3>اسأل وإحنا نرد</h3><p>أي سؤال عن منتج أو سعر أو توافره، كلمنا على واتساب ونرد عليك.</p></div>
+      <div class="why-card reveal"><div class="why-icon">🛡</div><h3>ضمان على الصيانة</h3><p>شغل الصيانة عندنا بضمان حقيقي.</p></div>
+      <div class="why-card reveal"><div class="why-icon">⚡</div><h3>سرعة في التنفيذ</h3><p>صيانة سريعة وتسليم في الميعاد المتفق عليه.</p></div>
+      <div class="why-card reveal"><div class="why-icon">💰</div><h3>أسعار مناسبة</h3><p>أسعار مدروسة وخصومات على موديلات مختارة.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Products ===== -->
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eyebrow">الأكثر طلبًا</span>
+      <h2>منتجات وعروض</h2>
+      <p>مجموعة مختارة من منتجاتنا بأسعارها الحالية. دوس "اطلب الآن" ونكمل معاك على واتساب.</p>
+    </div>
+    <div class="products-grid" id="productsGrid"><p class="grid-note">جاري تحميل المنتجات…</p><noscript><p class="grid-note">فعّل JavaScript عشان تشوف المنتجات، أو كلمنا على واتساب.</p></noscript></div>
+  </div>
+</section>
+
+<!-- ===== Maintenance ===== -->
+<section id="maintenance">
+  <div class="wrap">
+    <div class="maint reveal">
+      <div class="maint-inner">
+        <div>
+          <h2>صيانة تقدر تثق فيها</h2>
+          <p>من كسر الشاشة لمشاكل البطارية والشحن — بنتعامل مع موبايلك بعناية واحترافية.</p>
+          <div class="maint-list">
+            <div><span class="dot"></span> ضمان حقيقي على الشغل</div>
+            <div><span class="dot"></span> سرعة في التنفيذ</div>
+            <div><span class="dot"></span> تسليم في الميعاد المتفق عليه</div>
+          </div>
+          <a class="btn btn-gold" href="#contact">تواصل معنا بخصوص الصيانة</a>
+        </div>
+        <div class="maint-form">
+          <h3>احجز صيانة دلوقتي</h3>
+          <input type="text" id="repairPhoneModel" maxlength="80" placeholder="موديل الموبايل (مثال: Samsung A52)">
+          <select id="repairIssueType"><option>نوع العطل</option><option>كسر شاشة</option><option>مشكلة في البطارية</option><option>مشكلة في الشحن</option><option>عطل تاني</option></select>
+          <input type="text" id="repairContactNumber" maxlength="30" placeholder="رقم موبايلك للتواصل">
+          <button class="btn btn-gold" id="repairSend" type="button">ابعت الطلب على واتساب</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Reviews (shown only when there is at least one visible review) ===== -->
+<section id="reviews" hidden>
+  <div class="wrap">
+    <div class="sec-head reveal show">
+      <span class="sec-eyebrow">آراء العملاء</span>
+      <h2>عملاء وثقوا فينا</h2>
+    </div>
+    <div class="test-grid" id="reviewsGrid"></div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="sec-head reveal">
+    <span class="sec-eyebrow">أسئلة شائعة</span>
+    <h2>عندك سؤال؟</h2>
+  </div>
+  <div class="faq reveal">
+    <div class="faq-item">
+      <div class="faq-q"><span>هل المنتجات أصلية؟</span><span class="icon">+</span></div>
+      <div class="faq-a">عندنا أصلي وفيرست كوبي حسب الموديل والسعر. لو عايز تعرف نوع منتج معين، اسألنا على واتساب قبل ما تشتري.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q"><span>فيه ضمان على الصيانة؟</span><span class="icon">+</span></div>
+      <div class="faq-a">أيوه، شغل الصيانة بضمان، ومدته بتختلف حسب نوع العطل — اسألنا وقت الحجز.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q"><span>أطلب إزاي؟</span><span class="icon">+</span></div>
+      <div class="faq-a">اختار المنتج ودوس "اطلب الآن" أو ضيفه للسلة، وهتفتح لك رسالة واتساب جاهزة بتفاصيل طلبك، وبنأكده معاك هناك.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q"><span>فيه توصيل؟</span><span class="icon">+</span></div>
+      <div class="faq-a">أيوه، التوصيل متاح لأي مكان داخل الزقازيق، وفيه شحن للمحافظات. بنتفق معاك على التفاصيل والتكلفة على واتساب.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eyebrow">تواصل معنا</span>
+      <h2>محتاج تكلمنا؟</h2>
+      <p>إحنا موجودين لأي استفسار عن المنتجات أو الصيانة.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <h3 style="margin-bottom:6px; font-size:18px;">تابعنا وكلمنا مباشرة</h3>
+        <p style="color:var(--ink-soft); font-size:14px;">اختار الوسيلة الأسهل ليك</p>
+        <div class="contact-social">
+          <a href="https://chat.whatsapp.com/E9L6cf1lHGVJjMlViWo1Dg" target="_blank" rel="noopener noreferrer" class="social-row"><div class="ic wa">💬</div><div><h4 style="font-size:14px;">جروب الواتساب</h4><span style="font-size:12.5px; color:var(--ink-soft);">اطلب واسأل مباشرة</span></div></a>
+          <a href="https://www.facebook.com/share/14pcMu46GxS/" target="_blank" rel="noopener noreferrer" class="social-row"><div class="ic fb">f</div><div><h4 style="font-size:14px;">صفحة الفيسبوك</h4><span style="font-size:12.5px; color:var(--ink-soft);">تابع أحدث العروض</span></div></a>
+          <a href="https://www.instagram.com/z.a.g.s.tore" target="_blank" rel="noopener noreferrer" class="social-row"><div class="ic ig">◎</div><div><h4 style="font-size:14px;">إنستجرام</h4><span style="font-size:12.5px; color:var(--ink-soft);">صور المنتجات والعروض</span></div></a>
+          <a href="https://www.tiktok.com/@zagstore1" target="_blank" rel="noopener noreferrer" class="social-row"><div class="ic tt">♪</div><div><h4 style="font-size:14px;">تيك توك</h4><span style="font-size:12.5px; color:var(--ink-soft);">فيديوهات ونصايح صيانة</span></div></a>
+          <a href="https://t.me/+kjCnp9DdU8gxOTlk" target="_blank" rel="noopener noreferrer" class="social-row"><div class="ic tg">✈</div><div><h4 style="font-size:14px;">جروب تيليجرام</h4><span style="font-size:12.5px; color:var(--ink-soft);">تحديثات وإعلانات</span></div></a>
+        </div>
+      </div>
+      <div class="info-card reveal">
+        <div class="info-item"><div class="info-ic">📍</div><div><h4>مكان المحل</h4><p>الشرقية — الزقازيق — آخر شارع المعلمين</p></div></div>
+        <div class="info-item"><div class="info-ic">🕔</div><div><h4>مواعيد العمل</h4><p>طوال الأسبوع، من ٥ مساءً حتى ١٢ منتصف الليل</p></div></div>
+        <div class="info-item"><div class="info-ic">💬</div><div><h4>واتساب</h4><p><span dir="ltr">01201351841</span></p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="brand" style="justify-content:flex-end;">ZAG <span style="color:var(--gold-bright);">Store</span></div>
+      <p>متجر إكسسوارات موبايل وصيانة في الزقازيق — أصلي وفيرست كوبي، وصيانة بضمان.</p>
+    </div>
+    <div>
+      <h4>روابط سريعة</h4>
+      <ul><li><a href="#maintenance">الصيانة</a></li><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="#contact">تواصل معنا</a></li></ul>
+    </div>
+    <div>
+      <h4>تابعنا</h4>
+      <ul><li><a href="https://www.facebook.com/share/14pcMu46GxS/" target="_blank" rel="noopener noreferrer">فيسبوك</a></li><li><a href="https://www.instagram.com/z.a.g.s.tore" target="_blank" rel="noopener noreferrer">إنستجرام</a></li><li><a href="https://www.tiktok.com/@zagstore1" target="_blank" rel="noopener noreferrer">تيك توك</a></li><li><a href="https://chat.whatsapp.com/E9L6cf1lHGVJjMlViWo1Dg" target="_blank" rel="noopener noreferrer">جروب الواتساب</a></li><li><a href="https://t.me/+kjCnp9DdU8gxOTlk" target="_blank" rel="noopener noreferrer">جروب تيليجرام</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 ZAG Store — جميع الحقوق محفوظة</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/201201351841" target="_blank" rel="noopener noreferrer" aria-label="كلمنا على واتساب">💬</a>
+
+<!-- ===== Cart Drawer ===== -->
+<div class="overlay" id="overlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-head"><h3>سلة المشتريات</h3><button class="cart-close" id="cartClose" type="button" aria-label="إغلاق السلة">✕</button></div>
+  <div class="cart-items" id="cartItems"><div class="cart-empty">السلة فاضية — ضيف منتجات من قسم المنتجات 🛍</div></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>الإجمالي</span><span id="cartTotal">0 ج.م</span></div>
+    <button class="btn btn-gold" id="checkoutBtn" style="width:100%;" type="button">إتمام الطلب عبر واتساب</button>
+  </div>
+</div>
+
+<script src="products.js"></script>
+<script src="reviews.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
